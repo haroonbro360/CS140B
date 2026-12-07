@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Discover Pakistan to provide your feedback, suggestions or ideas about the website.">
+    <title>Contact Me - Discover Pakistan</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <img src="images/logo.png" alt="Discover Pakistan Logo">
+    <h1>Contact Me</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="culture.html">Culture</a>
+    <a href="food.html">Food</a>
+    <a href="places.html">Famous Places</a>
+    <a href="facts.html">Pakistan Facts</a>
+    <a href="contact.html" class="active">Contact Me</a>
+</nav>
+
+<div class="container">
+
+    <h2>Send Your Feedback</h2>
+    <p class="section-intro">
+        Please share your comments, questions and suggestions regarding this site with me.
+        If you have previously visited Pakistan, or wish to visit, feel free to drop a message.
+        I value your input and am thankful for you taking the time to share your feedback.
+    </p>
+
+    <form action="https://formspree.io/f/xkologge" method="POST" class="contact-form">
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Full name please" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+
+        <label for="country">Country:</label>
+        <input type="text" id="country" name="country" placeholder="Country of your residence?">
+
+        <label for="favorite">Favorite thing about Pakistan:</label>
+        <input type="text" id="favorite" name="favorite" placeholder="Like food, places to visit or the people">
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message here..."></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p class="form-note">
+        This form sends messages using
+        <a href="https://formspree.io" target="_blank">Formspree</a>,
+        a free email form service.
+    </p>
+
+</div>
+
+<footer>
+    <p>© 2026 Discover Pakistan with Haroon Suba</p>
+</footer>
+
+</body>
+</html>
